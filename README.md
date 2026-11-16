@@ -1,6 +1,6 @@
 # Hi, I'm Hussam Mousa 👋
 
-### Full-Stack Product Developer · SaaS · APIs · AI Integrations
+### Full-Stack Developer · SaaS · APIs · AI Integrations
 
 I build and improve web products from requirements and feature discussions through development, testing, documentation, and delivery.
 
