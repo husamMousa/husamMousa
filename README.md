@@ -1,250 +1,111 @@
-# Hi, I'm Hussam Mousa 👋
+# Hussam Mousa
 
-### Full-Stack Developer · SaaS · APIs · AI Integrations
+### Front-End Developer & QA Engineer · Vue.js · Nuxt.js · TypeScript
 
-I build and improve web products from requirements and feature discussions through development, testing, documentation, and delivery.
+I build front-ends for production SaaS and e-commerce products — and I own their quality end to end.
 
-My experience spans **SaaS platforms, e-commerce products, REST APIs, backend-driven systems, third-party integrations, QA, and Agile product development**.
+Three years at **Approved Technologies** and **Switch Pro**: **40+ production screens**, **100+ REST API integrations**, and role-based access across 3 user roles on a booking platform handling **500+ bookings a month**. On the backend I work with Laravel, MySQL and REST APIs, and I ship AI-powered features with the OpenAI and Gemini APIs.
 
-I work mainly with **TypeScript, Vue.js, Nuxt.js, Laravel, and REST APIs**, and I also have hands-on experience integrating AI features using the **OpenAI and Gemini APIs**.
-
-A large part of my professional work is in private company repositories, so my public GitHub does not represent the full scope of the products I have worked on.
+The other half of my work is quality — reviewing requirements before development, writing test scenarios and edge cases, and following bugs through to verified fixes: **200+ of them across 20+ validated releases**. Reading and writing the code is what makes the testing good. I can trace a defect from the UI through the API to the database instead of just reporting it.
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/hussamousa/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:hussammousa.me@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+<a href="https://www.linkedin.com/in/hussamousa/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="mailto:hussammousa.me@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
 </p>
 
 ---
 
-## What I Work On
+## Shipped
 
-### Product Development
+### Elite — commercial theme on the Zid Marketplace · 50+ sales
 
-I like working beyond the implementation step.
+A storefront theme built with Zid's Vitrin framework, approved and published on the Zid Theme Marketplace, where it has sold to **50+ merchants**.
 
-My work often includes:
+- **45+** reusable, merchant-configurable sections
+- **200+** theme settings per theme — merchants restyle the store without touching code
+- Arabic and English with full RTL support
+- **90+** Lighthouse, owned end to end: build → debug → performance → QA → marketplace submission
 
-- Understanding and discussing new product requirements
-- Analyzing user flows, edge cases, and technical approaches
-- Building frontend and backend-driven features
-- Integrating REST APIs and third-party services
-- Debugging issues across the application stack
-- Testing features before release
-- Writing feature and API documentation
-- Supporting products through production delivery
+Plus three more Zid storefronts: a second marketplace theme, a specialty coffee brand, and a membership store for a major Saudi football club.
 
-### Full-Stack Web Applications
+### BookForMe — SaaS booking & business management platform
 
-On the frontend, I mainly work with **Vue.js, Nuxt.js, TypeScript, Tailwind CSS, and responsive UI development**.
+Front-end, QA and Scrum on a platform handling 500+ bookings a month.
 
-On the backend side, I have worked with **Laravel, REST APIs, authentication, permissions, validation, database-driven business logic, webhooks, and integrations**.
+- Built the calendar and rescheduling module independently
+- Booking flows, CRM, dashboards, employee and service management
+- Permission-based UI across 3 roles, 100+ REST endpoints integrated
+- Functional and regression testing, release sign-off, and OpenAPI documentation
 
-I have also worked closely with backend teams through API design discussions, endpoint testing, code review, documentation, and integration planning.
+🔗 [bookforme.com](https://www.bookforme.com/)
 
-### AI Integrations
+### Shopo — multi-tenant e-commerce SaaS
 
-I have hands-on experience integrating AI capabilities into applications using:
-
-- OpenAI API
-- Gemini API
-- Structured API workflows
-- AI-powered product features
-
-I'm particularly interested in using AI where it solves a real product problem rather than adding it just as a feature.
-
-### Quality & Delivery
-
-My background also includes QA and Scrum responsibilities, which affects how I approach development.
-
-I pay attention to:
-
-- Requirements and edge cases
-- API behavior
-- Authentication and permissions
-- Regression risks
-- Error handling
-- Performance
-- Maintainability
-- Production behavior
-
-I have worked with **manual QA, Jest, Vitest, Cypress, Postman, Jira, and Agile/Scrum workflows**.
+Vue.js features and REST integration, plus mentoring Node.js backend interns — assigning Jira tasks, reviewing API behaviour, and verifying endpoints before front-end integration.
 
 ---
 
-## Technologies
+## Tech
 
-### Frontend
+**Front-end**
 
 <p>
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nuxt-00DC82?style=flat-square&logo=nuxt&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+<img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white" alt="Vue.js" />
+<img src="https://img.shields.io/badge/Nuxt-00DC82?style=flat-square&logo=nuxt&logoColor=white" alt="Nuxt" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
 </p>
 
-### Backend & APIs
+**Quality & testing**
 
 <p>
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/REST_APIs-005571?style=flat-square" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white" />
+<img src="https://img.shields.io/badge/Cypress-69D3A7?style=flat-square&logo=cypress&logoColor=white" alt="Cypress" />
+<img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
+<img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" alt="Jest" />
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
 </p>
 
-### AI
+**Back-end & APIs**
 
 <p>
-  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=google&logoColor=white" />
+<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+<img src="https://img.shields.io/badge/REST_APIs-005571?style=flat-square" alt="REST APIs" />
+<img src="https://img.shields.io/badge/OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white" alt="OpenAPI" />
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
 </p>
 
-### Development & Quality
+**AI & tooling**
 
 <p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cypress-69D3A7?style=flat-square&logo=cypress&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API" />
+<img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=google&logoColor=white" alt="Gemini API" />
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira" />
+<img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
 </p>
 
 ---
 
-## Selected Work
+## About this profile
 
-### BookForMe
-
-**SaaS booking and business management platform**
-
-Worked across several areas of the product, including feature development, requirement analysis, QA, documentation, and Scrum activities.
-
-My work included:
-
-- Analyzing features and discussing requirements before implementation
-- Building complex application flows with Vue.js, Nuxt.js, and TypeScript
-- Integrating REST APIs, authentication, and role-based functionality
-- Testing booking, CRM, dashboard, permissions, and account flows
-- Writing feature documentation, API documentation, and OpenAPI specifications
-- Supporting sprint planning and coordination between development, QA, and product
-
-🔗 https://www.bookforme.com/
+Nearly all of my work ships to private company repositories, so the commit graph here is quiet. The products above are the real record — most of them are live, and Elite is public on the Zid Marketplace.
 
 ---
 
-### Shopo
+## Currently
 
-**Multi-tenant e-commerce SaaS platform**
+Going deeper on **test automation** — Playwright and CI pipelines — and picking up **React / Next.js** alongside my Vue work.
 
-Worked across frontend development, API integration, testing, and backend coordination.
-
-Responsibilities included:
-
-- Building Vue.js application features
-- Integrating frontend functionality with REST APIs
-- Supervising Node.js backend interns
-- Creating and assigning backend tasks through Jira
-- Reviewing backend code and API behavior
-- Testing endpoints and feature flows
-- Maintaining API documentation
-
----
-
-### Custom Zid E-commerce Themes
-
-Built commercial storefront themes for different brands on the Zid e-commerce platform.
-
-My work included:
-
-- Learning and working with Zid's Vitrin platform architecture
-- Building reusable and merchant-configurable storefront sections
-- Working with product, category, cart, navigation, and store data
-- Supporting Arabic and English with full RTL layouts
-- Debugging, QA, performance improvements, and marketplace submission
-
----
-
-### Taskat
-
-**University Graduation Project**
-
-A project and task management platform built around Agile and Scrum workflows.
-
-Features included:
-
-- Project management
-- Backlog organization
-- Sprint planning
-- Task tracking
-- REST API integration
-- Real-time updates
-
----
-
-## How I Approach Product Development
-
-```text
-Idea / Requirement
-       │
-       ▼
-Understand the problem
-       │
-       ▼
-Analyze flows & edge cases
-       │
-       ▼
-Choose the technical approach
-       │
-       ▼
-Build & integrate
-       │
-       ▼
-Test & debug
-       │
-       ▼
-Document
-       │
-       ▼
-Deliver & improve
-```
-
----
-
-## GitHub Activity
-
-Most of my professional contributions are made to private company repositories.
+🌍 Gaza, Palestine · Remote · GMT+2 &nbsp;&nbsp;|&nbsp;&nbsp; 🗣️ Arabic (native) · English (professional working)
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=husamMousa&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-## Currently Growing In
-
-- Full-stack product architecture
-- AI-powered applications
-- API and third-party integrations
-- Automation and webhooks
-- Backend architecture
-- Testing and software quality
-- Scalable SaaS products
-
----
-
-## Let's Connect
-
-I'm interested in working on products involving:
-
-**Full-Stack Development · SaaS · APIs · AI Integrations · E-commerce · Automation · Software Quality**
-
-<p align="center">
-  <b>Understand the problem. Build the solution. Test it. Ship it.</b>
+<b>Understand the problem. Build it. Test it. Ship it.</b>
 </p>
