@@ -1,12 +1,10 @@
-# Hussam Mousa
+# Hi, I'm Hussam 👋
 
-### Front-End Developer & QA Engineer · Vue.js · Nuxt.js · TypeScript
+I'm a front-end developer from Gaza, and I do QA too. Those two sound like separate jobs but for me they've always been one: I build the feature, then I'm the one who tries to break it before anyone else gets the chance.
 
-I build front-ends for production SaaS and e-commerce products — and I own their quality end to end.
+For the past three years I've been at Approved Technologies, and since February I've also been working part-time with Switch Pro in Saudi Arabia. Day to day that's Vue, Nuxt and TypeScript. When the backend needs a hand I work with Laravel and MySQL, and lately I've been building features on top of the OpenAI and Gemini APIs.
 
-Three years at **Approved Technologies** and **Switch Pro**: **40+ production screens**, **100+ REST API integrations**, and role-based access across 3 user roles on a booking platform handling **500+ bookings a month**. On the backend I work with Laravel, MySQL and REST APIs, and I ship AI-powered features with the OpenAI and Gemini APIs.
-
-The other half of my work is quality — reviewing requirements before development, writing test scenarios and edge cases, and following bugs through to verified fixes: **200+ of them across 20+ validated releases**. Reading and writing the code is what makes the testing good. I can trace a defect from the UI through the API to the database instead of just reporting it.
+Some numbers, because they say more than adjectives do: roughly 40 production screens, over 100 REST endpoints integrated, 200+ bugs chased down and closed, and 20+ releases I signed off on. The booking platform I spent most of that time in handles around 500 bookings a month.
 
 <p align="left">
 <a href="https://www.linkedin.com/in/hussamousa/" target="_blank">
@@ -19,37 +17,31 @@ The other half of my work is quality — reviewing requirements before developme
 
 ---
 
-## Shipped
+## Things I've shipped
 
-### Elite — commercial theme on the Zid Marketplace · 50+ sales
+### Elite, a theme on the Zid Marketplace
 
-A storefront theme built with Zid's Vitrin framework, approved and published on the Zid Theme Marketplace, where it has sold to **50+ merchants**.
+This is the one I'm most proud of. I learned Zid's Vitrin framework from scratch and built a commercial storefront theme with it. It passed marketplace review and has sold to more than 50 merchants so far.
 
-- **45+** reusable, merchant-configurable sections
-- **200+** theme settings per theme — merchants restyle the store without touching code
-- Arabic and English with full RTL support
-- **90+** Lighthouse, owned end to end: build → debug → performance → QA → marketplace submission
+It ships with 45+ configurable sections and around 200 settings, so a merchant can rebuild their whole storefront without writing a line of code. Arabic and English, full RTL, 90+ on Lighthouse. I handled all of it: the build, the debugging, the performance work, the QA, and the submission.
 
-Plus three more Zid storefronts: a second marketplace theme, a specialty coffee brand, and a membership store for a major Saudi football club.
+After Elite I built three more Zid storefronts, including one for a specialty coffee brand and a membership store for a Saudi football club.
 
-### BookForMe — SaaS booking & business management platform
+### BookForMe
 
-Front-end, QA and Scrum on a platform handling 500+ bookings a month.
+A booking and business management SaaS. I did front-end, QA and Scrum on this one, which is an odd combination on paper but it worked out well.
 
-- Built the calendar and rescheduling module independently
-- Booking flows, CRM, dashboards, employee and service management
-- Permission-based UI across 3 roles, 100+ REST endpoints integrated
-- Functional and regression testing, release sign-off, and OpenAPI documentation
+The piece I built on my own was the calendar and rescheduling module, which turned out to be the trickiest thing in the product. Around that: booking flows, CRM, dashboards, staff and service management, and permission-based UI for three different user roles. On the QA side I ran the functional and regression passes, signed off the releases, and wrote the API documentation the rest of the team tested against.
 
 🔗 [bookforme.com](https://www.bookforme.com/)
 
-### Shopo — multi-tenant e-commerce SaaS
+### Shopo
 
-Vue.js features and REST integration, plus mentoring Node.js backend interns — assigning Jira tasks, reviewing API behaviour, and verifying endpoints before front-end integration.
+A multi-tenant e-commerce platform. I built Vue features and wired them up to the API. I also mentored a group of Node.js backend interns, which meant writing their Jira tasks, reviewing their work, and checking their endpoints actually did what they claimed before I integrated anything.
 
 ---
 
-## Tech
+## What I work with
 
 **Front-end**
 
@@ -63,7 +55,7 @@ Vue.js features and REST integration, plus mentoring Node.js backend interns —
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
 </p>
 
-**Quality & testing**
+**Testing**
 
 <p>
 <img src="https://img.shields.io/badge/Cypress-69D3A7?style=flat-square&logo=cypress&logoColor=white" alt="Cypress" />
@@ -72,7 +64,7 @@ Vue.js features and REST integration, plus mentoring Node.js backend interns —
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
 </p>
 
-**Back-end & APIs**
+**Back-end**
 
 <p>
 <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
@@ -82,7 +74,7 @@ Vue.js features and REST integration, plus mentoring Node.js backend interns —
 <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
 </p>
 
-**AI & tooling**
+**AI and tooling**
 
 <p>
 <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API" />
@@ -94,18 +86,16 @@ Vue.js features and REST integration, plus mentoring Node.js backend interns —
 
 ---
 
-## About this profile
+## Why my repos look empty
 
-Nearly all of my work ships to private company repositories, so the commit graph here is quiet. The products above are the real record — most of them are live, and Elite is public on the Zid Marketplace.
+My contribution graph is busy but there isn't much public code here, and that's because nearly everything I write goes into private company repositories. The projects above are the real record. Elite is live on the Zid Marketplace if you want to look at something I actually built.
 
 ---
 
-## Currently
+## Right now
 
-Going deeper on **test automation** — Playwright and CI pipelines — and picking up **React / Next.js** alongside my Vue work.
+I'm going deeper into test automation, mostly Playwright and getting suites running properly in CI. I'm also picking up React and Next.js to sit alongside the Vue work.
 
-🌍 Gaza, Palestine · Remote · GMT+2 &nbsp;&nbsp;|&nbsp;&nbsp; 🗣️ Arabic (native) · English (professional working)
+📍 Gaza, Palestine. Working remotely, GMT+2.
 
-<p align="center">
-<b>Understand the problem. Build it. Test it. Ship it.</b>
-</p>
+🗣️ Arabic (native), English (professional working)
